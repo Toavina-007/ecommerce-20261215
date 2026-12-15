@@ -26,7 +26,7 @@
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
 
----
+----
 
 ## 2. Répartition des tâches
 
