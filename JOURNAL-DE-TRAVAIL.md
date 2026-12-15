@@ -34,7 +34,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | | | à faire| |
+| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | Jedidia | Toavina | fait | |
 | 1 | Table `categorie`, menu issu de la base | | | à faire| |
 | 2 | Table `produit`, liste des produits d'une catégorie | | | à faire| |
 | 3 | Fiche produit | | | à faire| |
@@ -52,7 +52,7 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
 |---|---|---|---|---|---|---|---|---|
 | *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
-| 15/12/2026 | 15:42| 15:54 | RASOAMANANA Toavina |1 | | | | |
+| 15/12/2026 | 15:42| 16:24 | RASOAMANANA Toavina | 0 | structuration et execution de composer | aucun fichier touche (il n'y avait que des creations et des deplacement de fichier) |  | OK |
 | | | | | | | | | |
 | | | | | | | | | |
 
