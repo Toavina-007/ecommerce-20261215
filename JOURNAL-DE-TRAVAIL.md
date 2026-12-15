@@ -53,7 +53,7 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 |---|---|---|---|---|---|---|---|---|
 | *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
 | 15/12/2026 | 15:42| 16:24 | RASOAMANANA Toavina | 0 | structuration et execution de composer | aucun fichier touche (il n'y avait que des creations et des deplacement de fichier) |  | OK |
-| | | | | | | | | |
+| 15/12/2026 | 16:31 | 16:47 | RAKOTOMALALA Jedidia Herimia | 0 | Ajout de certain correctif au niveau du code | index.php | b100d0df15826a13584235a8c93fe00bc214f151 | partiel |
 | | | | | | | | | |
 
 ---
